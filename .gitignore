@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Personal Mi Fitness data (see data/README.md)
+data/copy/*
+!data/copy/.gitkeep
+data/export/*
+!data/export/.gitkeep
+
+# Legacy
+exports/
+exports-db/

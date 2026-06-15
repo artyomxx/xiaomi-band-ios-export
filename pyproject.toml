@@ -1,0 +1,20 @@
+[project]
+name = "band-export"
+version = "0.3.0"
+description = "Export Xiaomi Smart Band fitness data from Mi Fitness iOS sandbox dumps"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+
+[project.scripts]
+band-export-from-sandbox = "band_export.cli_db:main"
+band-extract-key = "band_export.extract_key:main"
+band-dump-schemas = "band_export.dump_schemas:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["band_export*"]
